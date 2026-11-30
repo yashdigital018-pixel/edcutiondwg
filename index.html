@@ -2,446 +2,356 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 
-<title>dwg</title>
+<title>DWG ALGO  ( CRYPTO AND FOREX )</title>
 
 <!-- META PIXEL -->
 <script>
 !function(f,b,e,v,n,t,s)
-{
-if(f.fbq)return;
-n=f.fbq=function(){
-n.callMethod ? n.callMethod.apply(n,arguments) : n.queue.push(arguments)
-};
-if(!f._fbq)f._fbq=n;
-n.push=n;
-n.loaded=!0;
-n.version='2.0';
-n.queue=[];
-t=b.createElement(e);
-t.async=!0;
-t.src=v;
-s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)
-}
-(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod ?
+n.callMethod.apply(n,arguments) : n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
 
-fbq('init','1473626740860903');
-fbq('track','PageView');
+fbq('init', '1473626740860903');
+fbq('track', 'PageView');
 </script>
 
 <noscript>
-<img height="1" width="1"
-style="display:none"
-src="https://www.facebook.com/tr?id=1473626740860903&ev=PageView&noscript=1">
+<img height="1" width="1" style="display:none"
+src="https://www.facebook.com/tr?id=1473626740860903&ev=PageView&noscript=1"/>
 </noscript>
+<!-- END META PIXEL -->
+
 
 <style>
 
 *{
-box-sizing:border-box;
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
 }
 
 html,body{
-margin:0;
-padding:0;
-width:100%;
-min-height:100%;
+    width:100%;
+    min-height:100%;
+    font-family:Georgia,"Times New Roman",serif;
+    background:#000;
+    color:#fff;
 }
 
 body{
-font-family:Arial,Helvetica,sans-serif;
-background:#ffffff;
-color:#151827;
+    display:flex;
+    justify-content:center;
+    padding:18px 10px 30px;
 }
 
 .page{
-width:100%;
-max-width:430px;
-min-height:100vh;
-margin:0 auto;
-padding:16px 13px 18px;
-background:#f6f7fb;
-text-align:center;
-overflow:hidden;
+    width:100%;
+    max-width:720px;
+    min-height:100vh;
+    background:#111;
+    border:3px solid #3f3f3f;
+    border-radius:34px;
+    padding:42px 34px 38px;
+    text-align:center;
+    box-shadow:0 0 18px rgba(255,255,255,.08);
 }
 
-.online{
-display:inline-flex;
-align-items:center;
-gap:7px;
-background:#e9f8ed;
-color:#34854a;
-border-radius:30px;
-padding:7px 14px;
-font-size:12px;
-font-weight:700;
-margin-bottom:13px;
+
+/* LOGO */
+
+.logo-wrap{
+    width:142px;
+    height:142px;
+    margin:0 auto 35px;
+    border-radius:50%;
+    border:7px solid #f6c515;
+    overflow:hidden;
+    background:#1e6b31;
 }
 
-.dot{
-width:7px;
-height:7px;
-border-radius:50%;
-background:#25c45a;
+.logo{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    display:block;
 }
 
-.photo-box{
-display:flex;
-align-items:center;
-justify-content:center;
-margin-bottom:9px;
-}
 
-.profile{
-width:96px;
-height:96px;
-border-radius:50%;
-object-fit:cover;
-display:block;
-border:4px solid #fff;
-box-shadow:0 2px 10px rgba(0,0,0,.16);
-}
+/* TITLE */
 
 h1{
-margin:0;
-font-size:23px;
-line-height:1.1;
-font-weight:800;
+    color:#f5c518;
+    font-size:clamp(30px,6vw,48px);
+    line-height:1.15;
+    letter-spacing:1px;
+    margin-bottom:30px;
+    text-transform:uppercase;
 }
+
+
+/* SUBTITLE */
 
 .subtitle{
-margin:6px 0 11px;
-color:#1768dc;
-font-size:14px;
-font-weight:700;
+    font-size:clamp(24px,4.5vw,36px);
+    font-weight:700;
+    margin-bottom:22px;
 }
 
-.stars{
-color:#f5a623;
-font-size:22px;
-letter-spacing:1px;
-line-height:1;
+
+/* MARKET TEXT */
+
+.markets{
+    color:#ddd;
+    font-size:clamp(20px,4vw,30px);
+    margin-bottom:40px;
 }
 
-.rating{
-margin:5px 0 12px;
-color:#777;
-font-size:12px;
-font-weight:700;
+
+/* TELEGRAM BUTTON */
+
+.telegram{
+    display:block;
+    width:100%;
+    padding:23px 18px;
+    border-radius:32px;
+    background:linear-gradient(90deg,#08b9e9,#2585f5);
+    color:#fff;
+    text-decoration:none;
+    font-size:clamp(21px,4.5vw,32px);
+    font-weight:700;
+    margin-bottom:42px;
+    box-shadow:0 7px 18px rgba(0,150,255,.18);
+    transition:.2s ease;
 }
 
-.cta{
-display:flex;
-align-items:center;
-justify-content:center;
-width:100%;
-min-height:52px;
-border-radius:13px;
-background:linear-gradient(110deg,#126cf3,#0757d8);
-color:#fff;
-text-decoration:none;
-font-size:15px;
-font-weight:800;
-margin-bottom:11px;
-box-shadow:0 3px 8px rgba(0,91,220,.16);
+.telegram:hover{
+    transform:translateY(-2px);
 }
 
-.stats{
-display:grid;
-grid-template-columns:repeat(3,1fr);
-gap:7px;
-margin-bottom:11px;
-}
 
-.stat{
-background:#fff;
-border-radius:11px;
-min-height:58px;
-display:flex;
-flex-direction:column;
-align-items:center;
-justify-content:center;
-box-shadow:0 2px 8px rgba(0,0,0,.05);
-}
-
-.stat strong{
-color:#1467dc;
-font-size:17px;
-line-height:1;
-margin-bottom:4px;
-}
-
-.stat span{
-font-size:11px;
-font-weight:800;
-}
-
-.offer{
-font-size:16px;
-line-height:1.3;
-font-weight:800;
-margin:0 0 5px;
-}
-
-.blue{
-color:#1267dc;
-}
-
-.small-text{
-color:#777;
-font-size:11px;
-line-height:1.35;
-margin-bottom:10px;
-}
-
-.limited{
-background:#fff2dc;
-color:#ff8a00;
-border-radius:22px;
-padding:9px 8px;
-font-size:11px;
-font-weight:800;
-margin-bottom:9px;
-}
+/* FEATURES */
 
 .features{
-display:flex;
-flex-direction:column;
-gap:7px;
-margin-bottom:10px;
+    text-align:left;
+    list-style:none;
+    margin:0 0 40px;
 }
 
-.feature{
-background:#fff;
-min-height:47px;
-border-radius:11px;
-display:flex;
-align-items:center;
-text-align:left;
-padding:0 12px;
-gap:9px;
-box-shadow:0 2px 8px rgba(0,0,0,.05);
-font-size:12px;
-font-weight:800;
+.features li{
+    font-size:clamp(20px,4vw,30px);
+    line-height:1.35;
+    margin:18px 0;
 }
 
-.icon{
-width:22px;
-text-align:center;
-font-size:17px;
-flex:none;
+.check{
+    color:#777;
+    margin-right:10px;
 }
 
-.disclaimer{
-color:#aaa;
-font-size:9px;
-line-height:1.3;
-font-weight:600;
-margin:3px 5px 11px;
+
+/* RISK */
+
+.risk{
+    color:#f0c62b;
+    font-size:clamp(17px,3.5vw,24px);
+    margin:30px 0 35px;
 }
 
-.line{
-height:1px;
-background:#d8d8d8;
-margin-bottom:9px;
-}
+
+/* ADS MANAGED BY YASH */
 
 .powered{
-font-size:11px;
-font-weight:800;
-color:#777;
+    display:inline-block;
+    padding:18px 28px;
+    border:2px solid #555;
+    border-radius:22px;
+    background:#242424;
+    color:#fff;
+    text-decoration:none;
+    font-size:clamp(18px,3.5vw,25px);
+    font-weight:700;
+    transition:.2s ease;
 }
 
-.powered a{
-color:#1467dc;
-text-decoration:none;
+.powered:hover{
+    transform:translateY(-2px);
+}
+
+.powered span{
+    color:#20a9ff;
+}
+
+
+/* MOBILE */
+
+@media(max-width:500px){
+
+    body{
+        padding:10px 6px 20px;
+    }
+
+    .page{
+        padding:35px 20px 32px;
+        border-radius:28px;
+    }
+
+    .logo-wrap{
+        width:130px;
+        height:130px;
+        margin-bottom:30px;
+    }
+
+    h1{
+        font-size:29px;
+    }
+
+    .subtitle{
+        font-size:23px;
+    }
+
+    .markets{
+        font-size:19px;
+        margin-bottom:30px;
+    }
+
+    .telegram{
+        font-size:21px;
+        padding:20px 12px;
+        border-radius:28px;
+    }
+
+    .features li{
+        font-size:19px;
+        margin:16px 0;
+    }
+
+    .risk{
+        font-size:16px;
+    }
+
+    .powered{
+        font-size:17px;
+        padding:15px 18px;
+    }
+
 }
 
 </style>
 </head>
 
+
 <body>
 
-<main class="page">
-
-<div class="online">
-<span class="dot"></span>
-5,947 Traders Online Now
-</div>
+<div class="page">
 
 
-<!-- PROFILE PHOTO -->
-<div class="photo-box">
+    <!-- LOGO -->
 
-<img
-id="profilePhoto"
-class="profile"
-src="myphoto.jpg"
-alt="Profile Photo">
+    <div class="logo-wrap">
 
-</div>
+        <img
+            src="logo.png"
+            alt="Stock Learner Logo"
+            class="logo"
+        >
 
-
-<h1>DWG ALGO</h1>
-
-<div class="subtitle">
-🏆 India's No.1 Stock Market Channel
-</div>
-
-<div class="stars">
-★★★★★
-</div>
-
-<div class="rating">
-4.9/5 (2340 Reviews)
-</div>
+    </div>
 
 
-<a
-class="cta"
-href="https://t.me/+nZ9fqm52kL1iNzI1"
-target="_blank"
-rel="noopener noreferrer"
-onclick="telegramClick()">
+    <!-- TITLE -->
 
-Join Free Telegram Channel →
-
-</a>
+    <h1>
+    DWG ALGO
 
 
-<div class="stats">
-
-<div class="stat">
-<strong>50K+</strong>
-<span>Members</span>
-</div>
-
-<div class="stat">
-<strong>5+</strong>
-<span>Years</span>
-</div>
-
-<div class="stat">
-<strong>95%</strong>
-<span>Accuracy</span>
-</div>
-
-</div>
+    </h1>
 
 
-<div class="offer">
+    <!-- SUBTITLE -->
 
-Get <span class="blue">FREE</span> Daily Calls<br>
-for NIFTY, BANKNIFTY &amp; SENSEX
-
-</div>
-
-
-<div class="small-text">
-
-Join thousands of traders getting daily market analysis
-
-</div>
+    <div class="subtitle">
+        🔥 DAILY MARKET UPDATES 🔥
+    </div>
 
 
-<div class="limited">
+    <!-- MARKETS -->
 
-🔥 Limited FREE Access Available
+    <div class="markets">
+        GOLD  • BITCOIN • ETHEREUM
+    </div>
 
-</div>
+
+    <!-- TELEGRAM BUTTON -->
+
+    <a
+        class="telegram"
+        href="https://t.me/+nZ9fqm52kL1iNzI1"
+        target="_blank"
+        rel="noopener"
+        onclick="if(typeof fbq==='function') fbq('track','Lead');"
+    >
+
+        🚀 Join Free Telegram Channel
+
+    </a>
 
 
-<div class="features">
+    <!-- FEATURES -->
 
-<div class="feature">
-<span class="icon">📊</span>
-<span>Daily Nifty &amp; BankNifty Levels</span>
-</div>
+    <ul class="features">
 
-<div class="feature">
-<span class="icon">🎓</span>
-<span>Educational Market Analysis</span>
-</div>
+        <li>
+            <span class="check">✔</span>
+            Daily Market Updates Free
+        </li>
 
-<div class="feature">
-<span class="icon">👥</span>
-<span>50,000+ Subscribers Community</span>
-</div>
+        <li>
+            <span class="check">✔</span>
+            F&amp;O Views for Study Purpose Only
+        </li>
+
+        <li>
+            <span class="check">✔</span>
+            Intraday &amp; Swing Setups
+        </li>
+
+        <li>
+            <span class="check">✔</span>
+            Beginner Friendly
+        </li>
+
+    </ul>
+
+
+    <!-- RISK DISCLAIMER -->
+
+    <div class="risk">
+        ⚠️ Market Investments are subject to Market Risks
+    </div>
+
+
+    <!-- YASH = SAME TELEGRAM LINK -->
+
+    <a
+        class="powered"
+        href="https://t.me/+60VgI7emtM83ZGY9"
+        target="_blank"
+        rel="noopener"
+        onclick="if(typeof fbq==='function') fbq('track','Lead');"
+    >
+
+        🔥 Ads Managed by <span>YASH</span>
+
+    </a>
+
 
 </div>
-
-
-<a
-class="cta"
-href="https://t.me/+nZ9fqm52kL1iNzI1"
-target="_blank"
-rel="noopener noreferrer"
-onclick="telegramClick()">
-
-Join Free Telegram Channel →
-
-</a>
-
-
-<div class="disclaimer">
-
-<b>Disclaimer:</b><br>
-
-This channel is for educational purposes only.
-Trading involves market risk.
-Please consult your financial advisor before making investment decisions.
-
-</div>
-
-
-<div class="line"></div>
-
-
-<div class="powered">
-
-🔥 Powered by
-
-<a
-href="https://t.me/+60VgI7emtM83ZGY9"
-target="_blank"
-rel="noopener noreferrer">
-
-YASH
-
-</a>
-
-</div>
-
-</main>
-
-
-<script>
-
-/* PHOTO AUTO REFRESH
-   GitHub में myphoto.jpg बदलते ही
-   नई फोटो लोड करने के लिए cache-busting
-*/
-
-const profilePhoto = document.getElementById("profilePhoto");
-
-profilePhoto.src = "myphoto.jpg?v=" + Date.now();
-
-
-/* TELEGRAM LEAD TRACKING */
-
-function telegramClick(){
-
-if(typeof fbq === "function"){
-
-fbq("track","Lead");
-
-}
-
-}
-
-</script>
 
 </body>
 </html>
